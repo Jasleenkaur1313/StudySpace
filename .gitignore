@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Allow example environment file
+!.env.example
+
+# Build files
+dist/
+
+# Uploaded files
+uploads/
+
+# System files
+.DS_Store
